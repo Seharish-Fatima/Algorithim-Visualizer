@@ -228,7 +228,7 @@ with btn_col3:
     st.caption("Tip: Smaller size + slower speed = prettier. Bigger size + faster speed = chaos.")
 
 if regen:
-    st.rerun()
+    st.experimental_rerun()
 
 placeholder_chart = st.empty()
 placeholder_metrics = st.empty()
